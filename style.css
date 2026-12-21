@@ -1,0 +1,41 @@
+*{box-sizing:border-box;touch-action:none;user-select:none}
+body{margin:0;background:#0d1220;color:#fff;font-family:system-ui,sans-serif;overflow:hidden}
+[hidden]{display:none!important}
+button{background:#ff6a1a;color:#fff;border:0;border-radius:8px;padding:10px 16px;font-weight:700;margin:4px}
+button.alt{background:#2a3350}
+#splash,#lobby,#hud{position:fixed;inset:0}
+#splash{display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(#26345f,#0d1220)}
+#splash h1{font-size:clamp(36px,9vw,80px);margin:0;letter-spacing:4px;text-shadow:0 4px 0 #ff6a1a,0 8px 18px #000;transform:perspective(500px) rotateX(18deg)}
+#splash input,aside input{padding:10px;border-radius:8px;border:0;margin:10px 0}
+#rot{position:fixed;inset:0;z-index:99;background:#000d;display:none;align-items:center;justify-content:center;font-size:22px}
+@media(orientation:portrait){#rot{display:flex}}
+#prof{position:absolute;left:10px;top:10px;display:flex;gap:8px;align-items:center;background:#1b2440;padding:6px 12px;border-radius:12px}
+#logo{width:44px;height:44px;border-radius:50%;background:#ff6a1a;display:grid;place-items:center;font-weight:900}
+#coins{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:#1b2440;padding:8px 16px;border-radius:20px}
+aside{position:absolute;right:0;top:0;bottom:60px;width:210px;background:#111a33;padding:10px;overflow:auto}
+#ol div{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin:4px 0}
+#ol button{padding:4px 8px;font-size:12px}
+#prev{position:absolute;left:25%;top:60px;width:40%;height:calc(100% - 130px)}
+footer{position:absolute;left:0;right:210px;bottom:0;display:flex;justify-content:center;padding:6px}
+.go{background:#1fb35a;padding:10px 34px}
+#pop,#shop{position:fixed;inset:0;background:#000a;display:grid;place-items:center;z-index:20}
+#pop>div,#shop{padding:20px;line-height:1.8}
+#shop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+#items{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+#inv{position:fixed;top:14px;left:50%;transform:translateX(-50%);background:#1b2440;border:2px solid #ff6a1a;padding:10px 16px;border-radius:12px;z-index:30}
+#toast{position:fixed;bottom:70px;left:50%;transform:translateX(-50%);background:#000b;padding:8px 14px;border-radius:8px;z-index:40;display:none}
+#top{position:absolute;top:8px;left:0;right:0;display:flex;gap:12px;justify-content:center;align-items:center;font-size:22px}
+.bar{width:30%;height:14px;background:#0008;border-radius:7px;overflow:hidden}.bar i{display:block;height:100%;background:#2ecc71;width:100%}
+.bar.o i{background:#e74c3c}
+#cross{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:30px;color:#fff;text-shadow:0 0 4px #000;pointer-events:none}
+#banner{position:absolute;top:30%;width:100%;text-align:center;font-size:42px;font-weight:900;text-shadow:0 3px 8px #000;pointer-events:none}
+#look{position:absolute;right:0;top:0;width:55%;height:100%}
+#joy{position:absolute;left:5%;bottom:8%;width:130px;height:130px;border-radius:50%;background:#fff2;border:2px solid #fff5}
+#stick{position:absolute;left:35px;top:35px;width:60px;height:60px;border-radius:50%;background:#fffa}
+#fire{position:absolute;right:6%;bottom:12%;width:90px;height:90px;border-radius:50%;font-size:34px;background:#e74c3ccc}
+#med{position:absolute;right:20%;bottom:6%;width:60px;height:60px;border-radius:50%;font-size:28px;background:#1fb35acc}
+#guns{position:absolute;right:8px;top:48px;display:flex;flex-direction:column}
+#guns button{padding:6px 10px;font-size:13px;background:#2a3350}#guns .on{background:#ff6a1a}
+#ammo{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);font-size:20px}
+#edit{position:absolute;left:8px;top:8px;padding:4px 8px;font-size:12px;background:#2a3350}
+.edit #joy,.edit #fire{outline:3px dashed #ff6a1a}

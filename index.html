@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<title>PSB Arena</title><link rel="stylesheet" href="style.css"></head><body>
+<div id="rot">📱 फ़ोन को Landscape में घुमाएँ</div>
+<div id="splash"><h1>PSB Game Studio</h1><p>1v1 Arena Shooter</p>
+<input id="nm" placeholder="Player name" maxlength="12">
+<button onclick="social('g')">Google Login</button><button onclick="social('f')">Facebook Login</button>
+<button class="alt" onclick="goLobby($('nm').value.trim()||'Guest')">Guest खेलें</button></div>
+
+<div id="lobby" hidden>
+ <div id="prof" onclick="$('pop').hidden=false"><div id="logo">P</div><div><b id="pn"></b><br>Lv <span id="pl"></span></div></div>
+ <div id="coins">🪙 <span id="cn"></span></div>
+ <aside><b>Online: <span id="oc">0</span></b>
+  <div id="ol"></div><input id="fid" placeholder="Friend ID"><button onclick="addFriend()">Add</button></aside>
+ <canvas id="prev"></canvas>
+ <footer><button onclick="$('shop').hidden=false">👕 Outfit</button>
+  <button id="mbtn" onclick="toggleMode()">Mode: Single</button><button class="go" onclick="startBtn()">START</button></footer>
+</div>
+
+<div id="pop" hidden onclick="this.hidden=true"><div>Player ID: <b id="pid"></b><br>Level: <b id="pl2"></b><br><small id="pt"></small></div></div>
+<div id="shop" hidden><div id="items"></div><button onclick="$('shop').hidden=true">Close</button></div>
+<div id="inv" hidden><span id="ivn"></span> बुला रहा है <button id="ivb">Accept</button></div>
+<div id="toast"></div>
+
+<div id="hud" hidden>
+ <div id="top"><div class="bar"><i id="hp"></i></div><b id="sc">0 : 0</b><div class="bar o"><i id="ohp"></i></div></div>
+ <div id="cross">+</div><div id="banner"></div>
+ <div id="look"></div><div id="joy"><i id="stick"></i></div>
+ <button id="fire">🔥</button><button id="med">+<small id="mc">2</small></button>
+ <div id="guns"></div><div id="ammo"></div>
+ <button id="edit">⚙ HUD</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+<script src="firebase-config.js"></script><script src="game.js"></script></body></html>
